@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --obsidian: #060606;
+    --obsidian-soft: #0e0e0e;
+    --gold: #d4af72;
+    --gold-light: #e7c992;
+    --gold-dark: #a68246;
+  }
+
+  html {
+    background-color: #060606;
+    color: #ffffff;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #060606;
+    overflow-x: hidden;
+  }
+
+  html[lang="en"] body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  html[lang="en"] .font-display {
+    font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
+  }
+
+  html[lang="ar"] body,
+  html[lang="ar"] .font-display {
+    font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Luxury gold button metallic sheen */
+.btn-gold {
+  background: linear-gradient(135deg, #e3c48a 0%, #c99e5b 55%, #b88b47 100%);
+  color: #090909;
+  box-shadow: 0 8px 30px rgba(212, 175, 114, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.25s ease;
+}
+
+.btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 36px rgba(212, 175, 114, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  filter: brightness(1.06);
+}
+
+.btn-gold:active {
+  transform: translateY(0px);
+}
+
+/* Secondary outlined dark glass button */
+.btn-outline-dark {
+  background: rgba(14, 14, 14, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+  backdrop-filter: blur(12px);
+  transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-outline-dark:hover {
+  border-color: rgba(212, 175, 114, 0.65);
+  background: rgba(212, 175, 114, 0.1);
+  color: #f3dcaf;
+  transform: translateY(-2px);
+}
+
+/* Luxury frosted dark service card */
+.glass-card {
+  background: linear-gradient(160deg, rgba(24, 24, 24, 0.78) 0%, rgba(11, 11, 11, 0.88) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.glass-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(212, 175, 114, 0.48);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65), 0 0 32px rgba(212, 175, 114, 0.09);
+}
+
+/* VIP Highlighted Card */
+.glass-card-vip {
+  background: linear-gradient(160deg, rgba(36, 28, 16, 0.82) 0%, rgba(12, 11, 9, 0.92) 100%);
+  border: 1px solid rgba(212, 175, 114, 0.36);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(212, 175, 114, 0.2);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.glass-card-vip:hover {
+  transform: translateY(-6px);
+  border-color: rgba(227, 196, 138, 0.72);
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.7), 0 0 42px rgba(212, 175, 114, 0.18);
+}
+
+/* Subtle ambient float animation for tools & shears */
+@keyframes slowFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-slow-float {
+  animation: slowFloat 6s ease-in-out infinite;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #060606;
+}
+::-webkit-scrollbar-thumb {
+  background: #26221b;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d4af72;
+}
